@@ -1,0 +1,24 @@
+// TFC DEDICATED SERVER CONFIGURATION SPECIFICATION FOR GUI
+"GameServerConfig"
+{
+	"mp_timelimit"
+	{
+		"name"	"Time limit"
+		"type"	"string"
+	}
+	"mp_fraglimit"
+	{
+		"name" "Frag limit"
+		"type" "string"
+	}
+	"mp_footsteps"
+	{
+		"name" "Footsteps"
+		"type" "enumeration"
+		"list"
+		{
+			"0" "Disabled"
+			"1"	"Enabled"
+		}
+	}
+}
